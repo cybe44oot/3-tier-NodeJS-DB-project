@@ -1,28 +1,4 @@
 
-# DevOps Shack User Management App
-
-This is a full-stack application for managing users with a front-end built using HTML, CSS, and JavaScript, and a back-end powered by Node.js, Express, and MySQL.
-
-## Table of Contents
-
-- [Features](#features)
-- [Prerequisites](#prerequisites)
-- [Setup Instructions](#setup-instructions)
-  - [1. Setting Up MySQL Server](#1-setting-up-mysql-server)
-  - [2. Configuring and Running the Client](#2-configuring-and-running-the-client)
-  - [3. Configuring and Running the Server](#3-configuring-and-running-the-server)
-- [Usage](#usage)
-- [License](#license)
-
-## Features
-
-- Add new users with a name, email, and role (User/Admin).
-- View a list of all users.
-- Edit user details.
-- Delete users.
-- Responsive and user-friendly UI.
-- Smooth animations and minimalistic design.
-
 ## Prerequisites
 
 Before setting up this project, ensure you have the following installed on your machine:
