@@ -126,6 +126,16 @@ The server side is built using Node.js and Express and connects to the MySQL dat
 
    The server will run on `http://localhost:5000` by default.
 
+   then enter the page and create users and they will be saved in the database.
+
+
+   ** checking with the database :
+   1-mysql -u root -p ( you will be prompted to enter your password)
+   2-use test_db;
+   3-show tables;
+   4-select * from users;
+   And you will see the users you created previously
+
 ## Usage
 
 After following the setup instructions, you can access the application by navigating to `http://localhost:5000` in your web browser.
